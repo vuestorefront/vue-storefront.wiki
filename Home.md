@@ -1,3 +1,3 @@
 Welcome to the vue-storefront wiki!
 
-[ElasticSearch query for grouped products](grouped-products)
+[UX use cases for offline](ux)
