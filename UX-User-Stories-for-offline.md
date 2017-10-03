@@ -1,6 +1,11 @@
 ## Stock availability while offline
 The merchant should mark the minimum quantities for products to be available offline. For any other items, we should display "Ask for product" or mark it as unavailable.
 
+## Promo rules
+We can support coupon codes but. The decision to make: if we should synchronize hash-codes of coupons with offline (I think not) or to validate codes only while Online (preferred, safer solution).
+
+Next thing is checkout/cart promo rules. I think here we can provide a proxy web method - cart and user data provided at the input and calculated price given at the other side. Will work only while online, but  I think it could be understandable for the user when communicated properly.
+
 ## Payments
 We should have an option for the merchant to select if:
 - only reservations / ask for product option is available while offline,
